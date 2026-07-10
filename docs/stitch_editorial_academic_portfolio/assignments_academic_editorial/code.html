@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Silva Editorial | Assignments</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&amp;family=Work+Sans:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "secondary-fixed": "#ffdad6",
+                      "on-error-container": "#93000a",
+                      "on-secondary": "#ffffff",
+                      "on-tertiary-container": "#b0afac",
+                      "tertiary-container": "#424340",
+                      "inverse-on-surface": "#f3f0ef",
+                      "on-error": "#ffffff",
+                      "on-primary": "#ffffff",
+                      "on-primary-fixed": "#410000",
+                      "tertiary-fixed-dim": "#c8c6c3",
+                      "on-background": "#1b1c1c",
+                      "surface-container-low": "#f6f3f2",
+                      "primary-container": "#8b0000",
+                      "error-container": "#ffdad6",
+                      "surface-container": "#f0eded",
+                      "inverse-primary": "#ffb4a8",
+                      "error": "#ba1a1a",
+                      "primary-fixed": "#ffdad4",
+                      "inverse-surface": "#303030",
+                      "outline": "#8e706b",
+                      "on-tertiary": "#ffffff",
+                      "surface-tint": "#b52619",
+                      "secondary": "#a23c36",
+                      "tertiary-fixed": "#e4e2de",
+                      "background": "#fcf9f8",
+                      "secondary-fixed-dim": "#ffb4ac",
+                      "on-tertiary-fixed-variant": "#474744",
+                      "secondary-container": "#fd8176",
+                      "on-primary-fixed-variant": "#920703",
+                      "on-secondary-fixed-variant": "#832521",
+                      "on-tertiary-fixed": "#1b1c1a",
+                      "primary-fixed-dim": "#ffb4a8",
+                      "surface": "#fcf9f8",
+                      "tertiary": "#2c2d2a",
+                      "on-surface-variant": "#5a403c",
+                      "primary": "#610000",
+                      "surface-bright": "#fcf9f8",
+                      "on-primary-container": "#ff907f",
+                      "surface-container-highest": "#e4e2e1",
+                      "on-secondary-fixed": "#410002",
+                      "on-surface": "#1b1c1c",
+                      "surface-variant": "#e4e2e1",
+                      "outline-variant": "#e3beb8",
+                      "surface-dim": "#dcd9d9",
+                      "surface-container-high": "#eae7e7",
+                      "on-secondary-container": "#731a17",
+                      "surface-container-lowest": "#ffffff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "stack-md": "24px",
+                      "stack-sm": "8px",
+                      "stack-xl": "96px",
+                      "stack-lg": "48px",
+                      "gutter-editorial": "32px",
+                      "margin-page": "64px"
+              },
+              "fontFamily": {
+                      "label-caps": ["Work Sans"],
+                      "headline-lg": ["Playfair Display"],
+                      "headline-lg-mobile": ["Playfair Display"],
+                      "body-lg": ["Work Sans"],
+                      "display-lg": ["Playfair Display"],
+                      "body-md": ["Work Sans"]
+              },
+              "fontSize": {
+                      "label-caps": ["14px", { "lineHeight": "20px", "letterSpacing": "0.1em", "fontWeight": "700" }],
+                      "headline-lg": ["48px", { "lineHeight": "56px", "fontWeight": "600" }],
+                      "headline-lg-mobile": ["36px", { "lineHeight": "42px", "fontWeight": "600" }],
+                      "body-lg": ["18px", { "lineHeight": "32px", "fontWeight": "400" }],
+                      "display-lg": ["84px", { "lineHeight": "92px", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+                      "body-md": ["16px", { "lineHeight": "28px", "fontWeight": "400" }]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+        }
+        
+        /* Subtle paper texture effect */
+        .paper-texture {
+            background-image: url("https://www.transparenttextures.com/patterns/felt-paper.png");
+            background-color: #fcf9f8;
+        }
+
+        /* Bow Illustration Wrapper */
+        .bow-flourish {
+            filter: sepia(0.2) saturate(1.5) hue-rotate(-15deg);
+            opacity: 0.15;
+            pointer-events: none;
+        }
+
+        /* Custom dash for lists */
+        .editorial-list li::before {
+            content: "—";
+            color: #610000;
+            margin-right: 12px;
+            font-weight: bold;
+        }
+
+        /* Ribbon Style */
+        .ribbon-tag {
+            background-color: #610000;
+            color: #ffffff;
+            padding: 4px 16px;
+            position: relative;
+            display: inline-block;
+            clip-path: polygon(100% 0, 95% 50%, 100% 100%, 0 100%, 0 0);
+        }
+
+        .shadow-soft-burgundy {
+            box-shadow: 0 20px 40px -10px rgba(99, 13, 13, 0.08);
+        }
+    </style>
+</head>
+<body class="paper-texture text-on-background min-h-screen">
+<!-- TopAppBar -->
+<header class="bg-background dark:bg-background border-b border-outline-variant docked full-width top-0 z-50 sticky">
+<nav class="flex justify-between items-center w-full px-margin-page py-stack-sm max-w-[1920px] mx-auto">
+<div class="font-headline-lg text-headline-lg italic text-primary dark:text-primary-fixed">
+                Silva Editorial
+            </div>
+<div class="hidden md:flex items-center gap-stack-lg">
+<a class="text-on-surface-variant font-body-md hover:italic hover:text-primary transition-all duration-300" href="#">Portfolio</a>
+<a class="text-primary font-bold border-b-2 border-primary pb-1" href="#">Archive</a>
+<a class="text-on-surface-variant font-body-md hover:italic hover:text-primary transition-all duration-300" href="#">About</a>
+<a class="text-on-surface-variant font-body-md hover:italic hover:text-primary transition-all duration-300" href="#">Contact</a>
+<button class="material-symbols-outlined text-secondary dark:text-secondary-fixed hover:text-primary transition-all duration-300">search</button>
+</div>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden material-symbols-outlined text-primary">menu</button>
+</nav>
+</header>
+<main class="max-w-[1920px] mx-auto px-margin-page py-stack-xl relative overflow-hidden">
+<!-- Background Bow Flourishes -->
+<div class="absolute top-20 -left-10 bow-flourish w-64 h-64 rotate-[-15deg]">
+<img class="w-full h-full object-contain" data-alt="A minimalist, hand-drawn ink illustration of a classic satin bow in a muted cherry red color. The illustration has a tactile, paper-like texture with slightly irregular edges, echoing an academic editorial aesthetic. The lighting is soft and flat, emphasizing the clean lines and artisan craftsmanship of the design against a cream-colored background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjW16mxAQq_DSV3ntyLtP4GHjLh4_7WSgd8ylx1SfkWeNocjArcwPcaM7Fhpp-ZKV84caiCUUwahBoDABbCy4Rbxp-Cn6aAlTYCgE7eQ4eGgC-9OVvf8gb8hL88t96tM6HqoggLsNcRNNn0_F-InDNtuyB5CO7XChOEOySDi4j1bMFc5gIu4c3gMcXQadtAGgZUcGAxaQlT4PTR5BJ9Nag2EjgCXeKw7BcmEK5CHo1igHog_xywJELgt_FD-XFk9XTx6pyG5cMqxXx"/>
+</div>
+<div class="absolute bottom-40 -right-10 bow-flourish w-80 h-80 rotate-[15deg]">
+<img class="w-full h-full object-contain" data-alt="A delicate, hand-sketched bow with long flowing ribbons in a deep burgundy shade. The style is reminiscent of vintage botanical illustrations or high-end boutique stationary. The strokes are fine and deliberate, creating a sense of refined elegance and intellectual depth. The overall mood is nostalgic and curated, blending perfectly into a minimalist layout." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxKVP4GLY4xFYCa9jfBTXpmH3tgqDWpPMpQXEGFFhMB2hNdBJW4Zs6hOwFCsqJpVcAXy1BU2nLqn9TU1I_wMYUVMhITvvlyWeohizBTRQ6sXYu7-vBcj_jMtAZyWSet7JUG9BFX7vUxg7xL1INbWdVp6XOcBKXg1Fj4W3-14eZU9jFSmISUM04k_HX851H8RjQ1LEWSKCMUhH1btiWTJp4djlkHFLyFWQbcbr9bqVdysEu4vmuVoeNYM7cdwRYVcI0pxgIbZWxbqW8"/>
+</div>
+<!-- Hero Section -->
+<div class="relative z-10 mb-stack-xl">
+<h1 class="font-display-lg text-display-lg italic text-primary mb-stack-sm">
+                Assignments
+            </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed">
+                A curated selection of scholarly research, editorial campaigns, and brand architectures developed throughout the 2023-2024 academic cycle.
+            </p>
+</div>
+<!-- Editorial Project Gallery -->
+<section class="space-y-stack-xl relative z-10">
+<!-- Project 1: Asymmetric Left -->
+<div class="flex flex-col md:flex-row gap-gutter-editorial items-center">
+<div class="w-full md:w-3/5 group overflow-hidden">
+<div class="relative aspect-[21/10] overflow-hidden">
+<img alt="Marketing Strategy Project" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGFEF8KMmzVOJv6nR3PBr3hm8z6gT1epVBBZ5M4q8mdTDgrF07XjTmF3RuzcOXySuVcLF7i1DOv7J_FyLD2sXWNJvyRPEkRu0wC84BTgggOlSPuxhZ-nmpyxp2OJcsEgR0luWI0iILqf4RfYim8WLsF3x-MeQ03e5bBy3QAcwMeBTOmxoVkm-q6lEF5WZG5BxefLfgyaTn-6_BLTa5QTu8ngffY2GWfPbnHTqqTB3b0g2E___EH8Y5QNOw-6un1lmjfAr7gIHD6kmq"/>
+<div class="absolute top-4 left-4">
+<span class="ribbon-tag font-label-caps text-label-caps">Published</span>
+</div>
+</div>
+</div>
+<div class="w-full md:w-2/5 md:pl-stack-lg">
+<span class="font-label-caps text-label-caps text-secondary block mb-2">CHAPTER 01</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-stack-sm">Marketing Strategy</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-stack-md leading-loose">
+                        An in-depth analysis of consumer psychographics and market positioning for heritage artisanal brands. This assignment focused on bridging traditional craftsmanship with modern digital ecosystems.
+                    </p>
+<button class="border border-secondary px-stack-md py-stack-sm text-secondary font-label-caps text-label-caps hover:underline transition-all">View Case Study</button>
+</div>
+</div>
+<!-- Project 2: Asymmetric Right (Reversed) -->
+<div class="flex flex-col md:flex-row-reverse gap-gutter-editorial items-center">
+<div class="w-full md:w-1/2 group">
+<div class="relative aspect-square md:aspect-[4/5] overflow-hidden bg-surface-container">
+<img alt="Brand Identity Assignment" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcyulD4RAut5ldDvT6bEd0gGkuvsy6WI2WHTh1ZQixkh8y3W7mSxsNISEffOBFhkD8XtczF1M9QFBTZJ44RJaKqSJ9noA3yCPDykcFBp6clgzh2ob35ZPEG91FcWy4Mge2lp3SKpQ1Fsdv02ygNgGMRjJAjQyYbTjx6vvKnDG9p8zxXk2y4OPQhrxiySrXfYjraw4JsqFBJMNIlzSQVIXNDjQOAQKyGeRGYj4QEXQYi_h5PAjC4ZEswb597TmkF67cD_x08lteKdsD"/>
+<div class="absolute bottom-4 right-4">
+<span class="ribbon-tag font-label-caps text-label-caps">Completed</span>
+</div>
+</div>
+</div>
+<div class="w-full md:w-1/2 md:pr-stack-lg">
+<span class="font-label-caps text-label-caps text-secondary block mb-2">CHAPTER 02</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-stack-sm">Brand Identity</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-stack-md leading-loose">
+                        Visualizing the intellectual soul of "Silva Editorial". This assignment involved creating a tactile design system that utilizes custom serifs, ink-wash textures, and asymmetrical layouts.
+                    </p>
+<ul class="editorial-list font-body-md text-body-md text-on-surface-variant space-y-2 mb-stack-md">
+<li>Typography Hierarchy</li>
+<li>Tactile Texture Mapping</li>
+<li>Asymmetric Layout Rules</li>
+</ul>
+<button class="bg-primary text-on-primary px-stack-md py-stack-sm font-label-caps text-label-caps hover:scale-105 transition-transform">Explore Visuals</button>
+</div>
+</div>
+<!-- Project 3: Wide Layout -->
+<div class="w-full pt-stack-lg border-t border-outline-variant">
+<div class="max-w-4xl">
+<span class="font-label-caps text-label-caps text-secondary block mb-2">CHAPTER 03</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-stack-md">Digital Analytics &amp; Narrative</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-lg">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                            A data-driven exploration of how storytelling affects conversion in editorial commerce. This research involved A/B testing asymmetrical layouts against traditional grid-based models, yielding a 14% increase in user engagement for editorial-first designs.
+                        </p>
+<div class="p-stack-md bg-surface-container-low border border-outline-variant italic font-body-lg text-primary self-center relative">
+<div class="absolute -top-4 -left-4 text-4xl opacity-20">“</div>
+                            The future of digital design lies in the rejection of the standard container, embracing instead the flow of the editorial page.
+                        </div>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter / Footer CTA -->
+<div class="mt-stack-xl pt-stack-xl border-t border-outline-variant flex flex-col md:flex-row justify-between items-end gap-stack-lg relative">
+<!-- Decorative Bow -->
+<div class="absolute -top-10 right-20 bow-flourish w-32 h-32 opacity-10">
+<img class="w-full h-full object-contain" data-alt="A small, elegant hand-inked bow graphic used as a subtle section divider. The deep cherry color is applied with a watercolor-like transparency, showing the texture of the paper beneath. The design is minimalist and sophisticated, perfectly suited for a high-end academic portfolio footer." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDve7MOPFPf935L7JNR9GCw2UdLXrtyCZiIngAFCJ1tCTfIUYaFXEL9t_vz714vfcIF0g-58JgY-lqodwbRcY-BujE2RzJ9bEm3O0AGaP69RotJr6ZUqtF3K4Y3I8aGnxzSlqR82JWEKayCuiS6lDedGzcUVZoGnqzeoTBsaBIBBpDPfoGVFG7_fhkdShzMe1WF9THx3qPZ999591Y0TT3IGuql_lAO4ttmLq80Iy40i4Q-wivBef9bybVCnlXFT1pGqeQ-eBg0AyWo"/>
+</div>
+<div class="max-w-md">
+<h3 class="font-headline-lg text-headline-lg text-on-surface mb-4">Newsletter</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Stay informed on the latest research and editorial exhibitions from the Silva Portfolio.</p>
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-secondary">EMAIL ADDRESS</label>
+<div class="flex gap-4">
+<input class="flex-grow bg-transparent border-b border-outline-variant py-2 focus:outline-none focus:border-primary transition-colors" placeholder="juliana@example.com" type="email"/>
+<button class="font-label-caps text-label-caps text-primary hover:italic transition-all">JOIN</button>
+</div>
+</div>
+</div>
+<div class="flex flex-col items-end gap-stack-sm">
+<div class="font-headline-lg text-headline-lg italic text-primary">JS</div>
+<div class="flex gap-gutter-editorial font-label-caps text-label-caps text-on-surface-variant">
+<a class="hover:text-primary" href="#">INSTAGRAM</a>
+<a class="hover:text-primary" href="#">LINKEDIN</a>
+<a class="hover:text-primary" href="#">ARE.NA</a>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-background dark:bg-background border-t border-outline-variant full-width bottom-0">
+<div class="w-full py-stack-xl px-margin-page flex flex-col md:flex-row justify-between items-center gap-stack-md max-w-[1920px] mx-auto">
+<div class="font-headline-lg text-headline-lg text-primary">Silva Editorial</div>
+<p class="font-body-md text-body-md text-on-surface-variant text-center md:text-left">
+                © 2024 Juliana Silva. All rights reserved. Institutional access available upon request.
+            </p>
+<div class="flex gap-stack-md font-label-caps text-label-caps">
+<a class="text-on-surface-variant hover:text-primary hover:underline transition-all" href="#">Academic Integrity</a>
+<a class="text-on-surface-variant hover:text-primary hover:underline transition-all" href="#">Archives</a>
+<a class="text-on-surface-variant hover:text-primary hover:underline transition-all" href="#">Privacy Policy</a>
+</div>
+</div>
+</footer>
+<!-- SideNavBar (Hidden on desktop as per TopAppBar preference, but included for completeness if needed) -->
+<aside class="hidden lg:flex fixed left-0 top-0 h-screen w-16 hover:w-64 transition-all duration-500 bg-surface-container-lowest dark:bg-surface-container-low border-r border-outline-variant group z-40 overflow-hidden flex-col py-stack-lg">
+<div class="px-5 mb-stack-xl">
+<div class="font-headline-lg text-headline-lg text-primary opacity-100 group-hover:block transition-opacity">S</div>
+</div>
+<nav class="flex-grow flex flex-col gap-2">
+<a class="flex items-center gap-stack-sm text-on-surface-variant pl-5 py-2 hover:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined">menu_book</span>
+<span class="font-label-caps text-label-caps opacity-0 group-hover:opacity-100 transition-opacity">Overview</span>
+</a>
+<a class="flex items-center gap-stack-sm text-secondary font-bold border-l-4 border-secondary pl-4 py-2 bg-surface-container-high" href="#">
+<span class="material-symbols-outlined">gallery_thumbnail</span>
+<span class="font-label-caps text-label-caps opacity-0 group-hover:opacity-100 transition-opacity">Archive</span>
+</a>
+<a class="flex items-center gap-stack-sm text-on-surface-variant pl-5 py-2 hover:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined">newspaper</span>
+<span class="font-label-caps text-label-caps opacity-0 group-hover:opacity-100 transition-opacity">Press</span>
+</a>
+</nav>
+<div class="px-5 pt-4 mt-auto border-t border-outline-variant">
+<button class="material-symbols-outlined text-on-surface-variant hover:text-primary transition-colors">settings</button>
+</div>
+</aside>
+<script>
+        // Micro-interaction for hover effects on project cards
+        document.querySelectorAll('.group').forEach(item => {
+            item.addEventListener('mouseenter', () => {
+                item.style.cursor = 'crosshair';
+            });
+        });
+    </script>
+</body></html>

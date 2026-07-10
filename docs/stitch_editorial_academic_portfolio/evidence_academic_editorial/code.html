@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Silva Editorial - Submission Repository</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&amp;family=Work+Sans:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed": "#ffdad6",
+                        "on-error-container": "#93000a",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-container": "#b0afac",
+                        "tertiary-container": "#424340",
+                        "inverse-on-surface": "#f3f0ef",
+                        "on-error": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "on-primary-fixed": "#410000",
+                        "tertiary-fixed-dim": "#c8c6c3",
+                        "on-background": "#1b1c1c",
+                        "surface-container-low": "#f6f3f2",
+                        "primary-container": "#8b0000",
+                        "error-container": "#ffdad6",
+                        "surface-container": "#f0eded",
+                        "inverse-primary": "#ffb4a8",
+                        "error": "#ba1a1a",
+                        "primary-fixed": "#ffdad4",
+                        "inverse-surface": "#303030",
+                        "outline": "#8e706b",
+                        "on-tertiary": "#ffffff",
+                        "surface-tint": "#b52619",
+                        "secondary": "#a23c36",
+                        "tertiary-fixed": "#e4e2de",
+                        "background": "#fcf9f8",
+                        "secondary-fixed-dim": "#ffb4ac",
+                        "on-tertiary-fixed-variant": "#474744",
+                        "secondary-container": "#fd8176",
+                        "on-primary-fixed-variant": "#920703",
+                        "on-secondary-fixed-variant": "#832521",
+                        "on-tertiary-fixed": "#1b1c1a",
+                        "primary-fixed-dim": "#ffb4a8",
+                        "surface": "#fcf9f8",
+                        "tertiary": "#2c2d2a",
+                        "on-surface-variant": "#5a403c",
+                        "primary": "#610000",
+                        "surface-bright": "#fcf9f8",
+                        "on-primary-container": "#ff907f",
+                        "surface-container-highest": "#e4e2e1",
+                        "on-secondary-fixed": "#410002",
+                        "on-surface": "#1b1c1c",
+                        "surface-variant": "#e4e2e1",
+                        "outline-variant": "#e3beb8",
+                        "surface-dim": "#dcd9d9",
+                        "surface-container-high": "#eae7e7",
+                        "on-secondary-container": "#731a17",
+                        "surface-container-lowest": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-md": "24px",
+                        "stack-sm": "8px",
+                        "stack-xl": "96px",
+                        "stack-lg": "48px",
+                        "gutter-editorial": "32px",
+                        "margin-page": "64px"
+                    },
+                    "fontFamily": {
+                        "label-caps": ["Work Sans"],
+                        "headline-lg": ["Playfair Display"],
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "body-lg": ["Work Sans"],
+                        "display-lg": ["Playfair Display"],
+                        "body-md": ["Work Sans"]
+                    },
+                    "fontSize": {
+                        "label-caps": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                        "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["36px", {"lineHeight": "42px", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "32px", "fontWeight": "400"}],
+                        "display-lg": ["84px", {"lineHeight": "92px", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "28px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #fcf9f8;
+            background-image: url("https://www.transparenttextures.com/patterns/felt.png");
+        }
+        .editorial-border {
+            border: 1px solid #e3beb8;
+        }
+        .ribbon-tag {
+            clip-path: polygon(100% 0, 100% 100%, 50% 85%, 0 100%, 0 0);
+        }
+        .bow-flourish {
+            filter: drop-shadow(2px 2px 2px rgba(99, 13, 13, 0.1));
+        }
+        .artifact-card:hover {
+            transform: translateY(-4px) rotate(-1deg);
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="font-body-md text-on-background overflow-x-hidden">
+<!-- Top Navigation Bar -->
+<header class="bg-background dark:bg-background border-b border-outline-variant fixed top-0 left-0 w-full z-50">
+<div class="flex justify-between items-center w-full px-margin-page py-stack-sm max-w-[1920px] mx-auto">
+<a class="font-headline-lg text-headline-lg italic text-primary dark:text-primary-fixed" href="#">Silva Editorial</a>
+<nav class="hidden md:flex items-center gap-stack-lg">
+<a class="text-on-surface-variant font-body-md hover:italic hover:text-primary transition-all duration-300" href="#">Portfolio</a>
+<a class="text-primary font-bold border-b-2 border-primary pb-1" href="#">Archive</a>
+<a class="text-on-surface-variant font-body-md hover:italic hover:text-primary transition-all duration-300" href="#">About</a>
+<a class="text-on-surface-variant font-body-md hover:italic hover:text-primary transition-all duration-300" href="#">Contact</a>
+<button class="text-secondary dark:text-secondary-fixed active:scale-95 transition-transform">
+<span class="material-symbols-outlined">search</span>
+</button>
+</nav>
+<button class="md:hidden text-secondary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<!-- Sidebar (Archive Level Context) -->
+<aside class="fixed left-0 top-0 h-screen hidden lg:flex flex-col py-stack-lg bg-surface-container-lowest dark:bg-surface-container-low border-r border-outline-variant w-64 z-40 mt-[72px]">
+<div class="px-6 mb-10">
+<h3 class="font-headline-lg text-[24px] text-primary">Silva Portfolio</h3>
+<p class="font-body-md text-on-surface-variant italic">Academic &amp; Editorial</p>
+</div>
+<nav class="flex flex-col gap-2">
+<a class="flex items-center gap-stack-sm text-on-surface-variant pl-5 py-2 hover:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined">menu_book</span>
+<span class="font-label-caps text-label-caps">Overview</span>
+</a>
+<a class="flex items-center gap-stack-sm text-on-surface-variant pl-5 py-2 hover:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined">biotech</span>
+<span class="font-label-caps text-label-caps">Research</span>
+</a>
+<a class="flex items-center gap-stack-sm text-secondary font-bold border-l-4 border-secondary pl-4 py-2 translate-x-1 transition-transform" href="#">
+<span class="material-symbols-outlined">gallery_thumbnail</span>
+<span class="font-label-caps text-label-caps">Archive</span>
+</a>
+<a class="flex items-center gap-stack-sm text-on-surface-variant pl-5 py-2 hover:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined">newspaper</span>
+<span class="font-label-caps text-label-caps">Press</span>
+</a>
+<a class="flex items-center gap-stack-sm text-on-surface-variant pl-5 py-2 hover:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined">edit_note</span>
+<span class="font-label-caps text-label-caps">Journal</span>
+</a>
+</nav>
+<div class="mt-auto px-6">
+<button class="w-full bg-primary text-on-primary py-3 px-4 font-label-caps text-label-caps transition-all hover:bg-primary-container">
+                Request CV
+            </button>
+<div class="mt-6 flex flex-col gap-2 pb-10">
+<a class="flex items-center gap-stack-sm text-on-surface-variant hover:text-primary text-sm" href="#">
+<span class="material-symbols-outlined text-[18px]">settings</span> Settings
+                </a>
+<a class="flex items-center gap-stack-sm text-on-surface-variant hover:text-primary text-sm" href="#">
+<span class="material-symbols-outlined text-[18px]">policy</span> Legal
+                </a>
+</div>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="lg:ml-64 pt-24 min-h-screen px-margin-page pb-stack-xl relative">
+<!-- Background Flourish (Bow) -->
+<div class="absolute top-20 right-10 opacity-10 pointer-events-none select-none">
+<span class="material-symbols-outlined text-[200px] text-primary">featured_seasonal_and_gifts</span>
+</div>
+<!-- Editorial Hero Section -->
+<section class="mb-stack-xl max-w-5xl">
+<div class="flex flex-col gap-4">
+<span class="font-label-caps text-label-caps text-secondary italic">Portfolio by Juliana Silva</span>
+<h1 class="font-display-lg text-display-lg text-primary italic leading-tight">Submission Repository</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mt-4 leading-relaxed">
+                    A curated archive of primary sources, project evidence, and scholarly contributions. This digital board serves as a tactile repository for the "Creative Presentation" series.
+                </p>
+</div>
+</section>
+<!-- Artifact Collection Board (Asymmetric Layout) -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-editorial">
+<!-- Left Column: Primary Evidence Feature -->
+<div class="md:col-span-7 flex flex-col gap-stack-lg">
+<div class="artifact-card bg-surface-container-lowest editorial-border p-stack-md relative overflow-hidden group">
+<div class="absolute -top-1 -left-1 w-12 h-12 bg-primary ribbon-tag z-10"></div>
+<div class="aspect-[1.5] w-full bg-surface-variant overflow-hidden mb-6">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuATTUNikCKWVAwyGorkxLzPEM8I4gRm5cNJ5Dc9mSURuWtj6FAKMREO1cXiDHSZj_EYqXq0kpnBl252ex0IHqYPsTSLW1U5WtQoScgJ7TwAAL1BwaVB-7ijwRXiMK0z3ZQbl7JUROHeQ0zfGQNowa20w7s2lUiPIF2zgj82S4I9oGJ3j3DMUhQRnvOopf5T-MrYXs8bWFTTROR3co9xrstT_JvJEKS7_1_w0v-x0HyhrnNgxg_MxdBIdSgSM5aTVoi71VyKWdTz34kB"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h2 class="font-headline-lg text-[32px] text-primary mb-2">Introduction: Portfolio Core</h2>
+<p class="font-body-md text-on-surface-variant italic mb-4">Master Manuscript #001</p>
+</div>
+<span class="material-symbols-outlined text-secondary">verified</span>
+</div>
+<p class="font-body-md text-on-surface-variant mb-6 leading-relaxed">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. The foundational visual narrative for the 2024 editorial cycle.
+                    </p>
+<div class="flex gap-4">
+<button class="bg-primary text-on-primary font-label-caps text-label-caps py-2 px-6 hover:underline underline-offset-4">Download PDF</button>
+<button class="border border-secondary text-secondary font-label-caps text-label-caps py-2 px-6 hover:bg-secondary-fixed transition-colors">Inspect Metadata</button>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-stack-md">
+<!-- Smaller Artifact 1 -->
+<div class="artifact-card bg-white editorial-border p-6 rotate-1">
+<div class="w-full h-48 bg-surface-container-high mb-4 flex items-center justify-center">
+<span class="material-symbols-outlined text-outline-variant text-[48px]">draw</span>
+</div>
+<h4 class="font-label-caps text-label-caps text-primary border-b border-outline-variant pb-2 mb-3">Conceptual Sketching</h4>
+<p class="font-body-md text-sm text-on-surface-variant italic">Hand-inked annotations and layout drafts from the initial presentation workshop.</p>
+</div>
+<!-- Smaller Artifact 2 -->
+<div class="artifact-card bg-white editorial-border p-6 -rotate-1">
+<div class="w-full h-48 bg-surface-container-high mb-4 flex items-center justify-center">
+<span class="material-symbols-outlined text-outline-variant text-[48px]">history_edu</span>
+</div>
+<h4 class="font-label-caps text-label-caps text-primary border-b border-outline-variant pb-2 mb-3">Institutional Reference</h4>
+<p class="font-body-md text-sm text-on-surface-variant italic">Letters of recommendation and academic validation from the Editorial Board.</p>
+</div>
+</div>
+</div>
+<!-- Right Column: Curated Links & Small Details -->
+<div class="md:col-span-5 flex flex-col gap-stack-lg">
+<!-- Content List (Reimagined from image) -->
+<div class="bg-surface-container p-stack-lg editorial-border shadow-[4px_4px_0px_#e3beb8] relative">
+<div class="absolute -top-6 -right-6 text-primary rotate-12">
+<span class="material-symbols-outlined text-[64px] bow-flourish">redeem</span>
+</div>
+<h3 class="font-headline-lg text-[32px] text-primary mb-8 border-b-2 border-primary w-fit pr-8">List of Contents</h3>
+<ul class="flex flex-col gap-4">
+<li class="flex items-center justify-between group cursor-pointer">
+<span class="font-label-caps text-label-caps text-on-surface-variant group-hover:text-primary transition-colors">01. Introduction</span>
+<span class="h-[1px] flex-grow mx-4 bg-outline-variant group-hover:bg-primary"></span>
+<span class="material-symbols-outlined text-secondary opacity-0 group-hover:opacity-100 transition-opacity">arrow_forward</span>
+</li>
+<li class="flex items-center justify-between group cursor-pointer">
+<span class="font-label-caps text-label-caps text-on-surface-variant group-hover:text-primary transition-colors">02. About Me</span>
+<span class="h-[1px] flex-grow mx-4 bg-outline-variant group-hover:bg-primary"></span>
+<span class="material-symbols-outlined text-secondary opacity-0 group-hover:opacity-100 transition-opacity">arrow_forward</span>
+</li>
+<li class="flex items-center justify-between group cursor-pointer">
+<span class="font-label-caps text-label-caps text-on-surface-variant group-hover:text-primary transition-colors">03. Project Portfolio</span>
+<span class="h-[1px] flex-grow mx-4 bg-outline-variant group-hover:bg-primary"></span>
+<span class="material-symbols-outlined text-secondary opacity-0 group-hover:opacity-100 transition-opacity">arrow_forward</span>
+</li>
+<li class="flex items-center justify-between group cursor-pointer">
+<span class="font-label-caps text-label-caps text-on-surface-variant group-hover:text-primary transition-colors">04. Personal Skills</span>
+<span class="h-[1px] flex-grow mx-4 bg-outline-variant group-hover:bg-primary"></span>
+<span class="material-symbols-outlined text-secondary opacity-0 group-hover:opacity-100 transition-opacity">arrow_forward</span>
+</li>
+<li class="flex items-center justify-between group cursor-pointer">
+<span class="font-label-caps text-label-caps text-on-surface-variant group-hover:text-primary transition-colors">05. Experience</span>
+<span class="h-[1px] flex-grow mx-4 bg-outline-variant group-hover:bg-primary"></span>
+<span class="material-symbols-outlined text-secondary opacity-0 group-hover:opacity-100 transition-opacity">arrow_forward</span>
+</li>
+</ul>
+</div>
+<!-- Hand-Drawn Flourish Mockup (The Cherries/Decorative element) -->
+<div class="relative py-10">
+<div class="flex items-center gap-6">
+<div class="w-24 h-24 rounded-full bg-secondary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-[48px]">allergies</span>
+</div>
+<div>
+<p class="font-headline-lg text-[20px] text-primary italic leading-tight">"A creation without soul is merely a shell."</p>
+<p class="font-label-caps text-xs text-on-surface-variant mt-2">— Marginalia Note #42</p>
+</div>
+</div>
+</div>
+<!-- Resource Tiles -->
+<div class="grid grid-cols-1 gap-4">
+<div class="p-6 bg-white editorial-border flex items-center gap-6 hover:bg-surface-container transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-primary">description</span>
+<div>
+<p class="font-label-caps text-label-caps">Curriculum Vitae</p>
+<p class="text-xs text-on-surface-variant">Last updated October 2024</p>
+</div>
+</div>
+<div class="p-6 bg-white editorial-border flex items-center gap-6 hover:bg-surface-container transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-primary">contact_mail</span>
+<div>
+<p class="font-label-caps text-label-caps">Press Kit</p>
+<p class="text-xs text-on-surface-variant">High-res assets for publication</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Narrative Section -->
+<section class="mt-stack-xl flex flex-col items-center text-center max-w-3xl mx-auto">
+<span class="material-symbols-outlined text-primary mb-6">ink_pen</span>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4 italic">Introducing The Archive</h2>
+<p class="font-body-md text-on-surface-variant leading-loose">
+                Every piece in this repository has been meticulously curated to showcase the evolution of academic editorial design. From the bold strokes of the "Creative Presentation" hero to the subtle cherries of marginal decoration, we invite you to explore the depth of the creative process.
+            </p>
+<div class="mt-8 flex gap-8">
+<div class="text-center">
+<span class="block font-headline-lg text-[32px] text-primary">24+</span>
+<span class="font-label-caps text-xs text-secondary">Major Exhibits</span>
+</div>
+<div class="w-[1px] h-12 bg-outline-variant"></div>
+<div class="text-center">
+<span class="block font-headline-lg text-[32px] text-primary">15k</span>
+<span class="font-label-caps text-xs text-secondary">Archive Hits</span>
+</div>
+<div class="w-[1px] h-12 bg-outline-variant"></div>
+<div class="text-center">
+<span class="block font-headline-lg text-[32px] text-primary">8yr</span>
+<span class="font-label-caps text-xs text-secondary">Active Tenure</span>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="lg:ml-64 bg-background dark:bg-background border-t border-outline-variant w-full">
+<div class="w-full py-stack-xl px-margin-page flex flex-col md:flex-row justify-between items-center gap-stack-md max-w-[1920px] mx-auto">
+<div class="flex flex-col gap-2">
+<span class="font-headline-lg text-headline-lg text-primary">Juliana Silva</span>
+<p class="font-body-md text-on-surface-variant text-sm">© 2024 Juliana Silva. All rights reserved. Institutional access available upon request.</p>
+</div>
+<nav class="flex gap-stack-lg">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary hover:underline transition-all" href="#">Academic Integrity</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary hover:underline transition-all" href="#">Contact</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary hover:underline transition-all" href="#">Archives</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary hover:underline transition-all" href="#">Privacy Policy</a>
+</nav>
+</div>
+</footer>
+<script>
+        // Micro-interaction: Smooth hover for cards
+        const cards = document.querySelectorAll('.artifact-card');
+        cards.forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                // Any specific JS logic for hovers if needed
+            });
+        });
+
+        // Simple animation for the "cherries" element on scroll
+        window.addEventListener('scroll', () => {
+            const flourish = document.querySelector('.bow-flourish');
+            if (flourish) {
+                const scroll = window.scrollY;
+                flourish.parentElement.style.transform = `translateY(${scroll * 0.1}px) rotate(${scroll * 0.02}deg)`;
+            }
+        });
+    </script>
+</body></html>

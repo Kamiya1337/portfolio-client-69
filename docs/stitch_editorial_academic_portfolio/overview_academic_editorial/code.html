@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dinh Thai Son | Academic Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&amp;family=Work+Sans:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+                  "secondary-fixed": "#ffdad6",
+                  "on-error-container": "#93000a",
+                  "on-secondary": "#ffffff",
+                  "on-tertiary-container": "#b0afac",
+                  "tertiary-container": "#424340",
+                  "inverse-on-surface": "#f3f0ef",
+                  "on-error": "#ffffff",
+                  "on-primary": "#ffffff",
+                  "on-primary-fixed": "#410000",
+                  "tertiary-fixed-dim": "#c8c6c3",
+                  "on-background": "#1b1c1c",
+                  "surface-container-low": "#f6f3f2",
+                  "primary-container": "#8b0000",
+                  "error-container": "#ffdad6",
+                  "surface-container": "#f0eded",
+                  "inverse-primary": "#ffb4a8",
+                  "error": "#ba1a1a",
+                  "primary-fixed": "#ffdad4",
+                  "inverse-surface": "#303030",
+                  "outline": "#8e706b",
+                  "on-tertiary": "#ffffff",
+                  "surface-tint": "#b52619",
+                  "secondary": "#a23c36",
+                  "tertiary-fixed": "#e4e2de",
+                  "background": "#fcf9f8",
+                  "secondary-fixed-dim": "#ffb4ac",
+                  "on-tertiary-fixed-variant": "#474744",
+                  "secondary-container": "#fd8176",
+                  "on-primary-fixed-variant": "#920703",
+                  "on-secondary-fixed-variant": "#832521",
+                  "on-tertiary-fixed": "#1b1c1a",
+                  "primary-fixed-dim": "#ffb4a8",
+                  "surface": "#fcf9f8",
+                  "tertiary": "#2c2d2a",
+                  "on-surface-variant": "#5a403c",
+                  "primary": "#610000",
+                  "surface-bright": "#fcf9f8",
+                  "on-primary-container": "#ff907f",
+                  "surface-container-highest": "#e4e2e1",
+                  "on-secondary-fixed": "#410002",
+                  "on-surface": "#1b1c1c",
+                  "surface-variant": "#e4e2e1",
+                  "outline-variant": "#e3beb8",
+                  "surface-dim": "#dcd9d9",
+                  "surface-container-high": "#eae7e7",
+                  "on-secondary-container": "#731a17",
+                  "surface-container-lowest": "#ffffff"
+          },
+          "borderRadius": {
+                  "DEFAULT": "0.25rem",
+                  "lg": "0.5rem",
+                  "xl": "0.75rem",
+                  "full": "9999px"
+          },
+          "spacing": {
+                  "stack-md": "24px",
+                  "stack-sm": "8px",
+                  "stack-xl": "96px",
+                  "stack-lg": "48px",
+                  "gutter-editorial": "32px",
+                  "margin-page": "64px"
+          },
+          "fontFamily": {
+                  "label-caps": ["Work Sans"],
+                  "headline-lg": ["Playfair Display"],
+                  "headline-lg-mobile": ["Playfair Display"],
+                  "body-lg": ["Work Sans"],
+                  "display-lg": ["Playfair Display"],
+                  "body-md": ["Work Sans"]
+          },
+          "fontSize": {
+                  "label-caps": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                  "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "600"}],
+                  "headline-lg-mobile": ["36px", {"lineHeight": "42px", "fontWeight": "600"}],
+                  "body-lg": ["18px", {"lineHeight": "32px", "fontWeight": "400"}],
+                  "display-lg": ["84px", {"lineHeight": "92px", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                  "body-md": ["16px", {"lineHeight": "28px", "fontWeight": "400"}]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+    }
+    
+    .paper-texture {
+      background-image: url("https://www.transparenttextures.com/patterns/natural-paper.png");
+    }
+
+    .ribbon-motif {
+      position: relative;
+    }
+
+    .ribbon-motif::before {
+      content: ' ';
+      position: absolute;
+      width: 120px;
+      height: 120px;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23a23c36' opacity='0.15'%3E%3Cpath d='M12,2C10.5,2 9.17,2.5 8.16,3.37C6.46,4.82 5,7.14 5,10C5,11.5 5.5,12.83 6.37,13.84C6.9,14.46 7.5,15 8.16,15.37C8.16,15.37 3,21 3,21L4,22L9.46,16.54C10.24,16.84 11.1,17 12,17C12.9,17 13.76,16.84 14.54,16.54L20,22L21,21L15.84,15.37C16.5,15 17.1,14.46 17.63,13.84C18.5,12.83 19,11.5 19,10C19,7.14 17.54,4.82 15.84,3.37C14.83,2.5 13.5,2 12,2M12,4C13,4 13.92,4.35 14.63,4.97C15.96,6.13 17,8.04 17,10C17,11 16.65,11.92 16.03,12.63C15.65,13.06 15.2,13.43 14.63,13.63C14.07,13.86 13.4,14 12.63,14H11.37C10.6,14 9.93,13.86 9.37,13.63C8.8,13.43 8.35,13.06 7.97,12.63C7.35,11.92 7,11 7,10C7,8.04 8.04,6.13 9.37,4.97C10.08,4.35 11,4 12,4Z'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .asymmetric-float {
+      transform: translateY(-20px);
+    }
+
+    .dash-list-item::before {
+      content: "—";
+      color: #610000;
+      margin-right: 12px;
+      font-weight: bold;
+    }
+
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #fcf9f8;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #e3beb8;
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary-fixed selection:text-on-primary-fixed paper-texture">
+<nav class="fixed top-0 left-0 w-full z-50 bg-background/80 backdrop-blur-md border-b border-outline-variant flex justify-between items-center px-margin-page py-stack-sm max-w-[1920px] mx-auto" id="top-app-bar">
+<div class="font-headline-lg text-headline-lg italic text-primary">Silva Editorial</div>
+<div class="hidden md:flex gap-gutter-editorial">
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-label-caps" href="#">Portfolio</a>
+<a class="text-on-surface-variant font-label-caps hover:italic hover:text-primary transition-all duration-300" href="#">Archive</a>
+<a class="text-on-surface-variant font-label-caps hover:italic hover:text-primary transition-all duration-300" href="#">About</a>
+<a class="text-on-surface-variant font-label-caps hover:italic hover:text-primary transition-all duration-300" href="#">Contact</a>
+</div>
+<div class="flex items-center gap-stack-md">
+<button class="material-symbols-outlined text-secondary hover:scale-110 transition-transform cursor-pointer" data-icon="search">search</button>
+<button class="md:hidden material-symbols-outlined text-secondary" data-icon="menu">menu</button>
+</div>
+</nav>
+<aside class="hidden xl:flex fixed left-0 top-0 h-screen w-64 bg-surface-container-lowest border-r border-outline-variant flex-col py-stack-lg z-40" id="side-nav">
+<div class="px-stack-lg mb-stack-xl">
+<div class="font-headline-lg text-headline-lg text-primary leading-tight">Silva Portfolio</div>
+<div class="font-body-md text-on-surface-variant mt-2 italic">Academic &amp; Editorial</div>
+</div>
+<nav class="flex-1 flex flex-col gap-1">
+<a class="flex items-center gap-stack-sm text-secondary font-bold border-l-4 border-secondary pl-4 py-2 translate-x-1 transition-transform font-label-caps" href="#">
+<span class="material-symbols-outlined" data-icon="menu_book">menu_book</span>
+        Overview
+      </a>
+<a class="flex items-center gap-stack-sm text-on-surface-variant pl-5 py-2 hover:bg-surface-container-high transition-colors font-label-caps" href="#">
+<span class="material-symbols-outlined" data-icon="biotech">biotech</span>
+        Research
+      </a>
+<a class="flex items-center gap-stack-sm text-on-surface-variant pl-5 py-2 hover:bg-surface-container-high transition-colors font-label-caps" href="#">
+<span class="material-symbols-outlined" data-icon="gallery_thumbnail">gallery_thumbnail</span>
+        Exhibitions
+      </a>
+<a class="flex items-center gap-stack-sm text-on-surface-variant pl-5 py-2 hover:bg-surface-container-high transition-colors font-label-caps" href="#">
+<span class="material-symbols-outlined" data-icon="newspaper">newspaper</span>
+        Press
+      </a>
+<a class="flex items-center gap-stack-sm text-on-surface-variant pl-5 py-2 hover:bg-surface-container-high transition-colors font-label-caps" href="#">
+<span class="material-symbols-outlined" data-icon="edit_note">edit_note</span>
+        Journal
+      </a>
+</nav>
+<div class="px-stack-lg mt-auto space-y-4">
+<button class="w-full py-2 px-4 border border-secondary text-secondary font-label-caps hover:bg-secondary hover:text-white transition-all">Request CV</button>
+<div class="pt-stack-md border-t border-outline-variant flex flex-col gap-2">
+<a class="flex items-center gap-2 text-on-surface-variant text-xs font-label-caps" href="#">
+<span class="material-symbols-outlined text-sm" data-icon="settings">settings</span> Settings
+        </a>
+<a class="flex items-center gap-2 text-on-surface-variant text-xs font-label-caps" href="#">
+<span class="material-symbols-outlined text-sm" data-icon="policy">policy</span> Legal
+        </a>
+</div>
+</div>
+</aside>
+<main class="xl:ml-64 pt-24 min-h-screen">
+<section class="px-margin-page py-stack-xl flex flex-col items-center text-center relative overflow-hidden">
+<div class="absolute top-10 left-10 opacity-20 transform -rotate-12">
+<span class="material-symbols-outlined text-9xl text-primary" style="font-variation-settings: 'FILL' 1;">cake</span>
+</div>
+<div class="absolute bottom-20 right-10 opacity-10 transform rotate-12">
+<span class="material-symbols-outlined text-[200px] text-secondary">flare</span>
+</div>
+<p class="font-label-caps text-secondary mb-stack-sm tracking-widest">PORTFOLIO BY DINH THAI SON</p>
+<h1 class="font-display-lg text-display-lg text-primary italic leading-none mb-stack-lg">
+        Academic Portfolio
+      </h1>
+<div class="flex flex-col md:flex-row items-center gap-stack-lg mt-stack-md max-w-4xl">
+<div class="relative w-48 h-48 md:w-64 md:h-64 shrink-0">
+<div class="absolute inset-0 bg-secondary rounded-full -rotate-6 translate-x-2 translate-y-2 opacity-10"></div>
+<div class="w-full h-full rounded-full overflow-hidden border-2 border-primary-container p-2">
+<img alt="Dinh Thai Son Portrait" class="w-full h-full object-cover rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuATTUNikCKWVAwyGorkxLzPEM8I4gRm5cNJ5Dc9mSURuWtj6FAKMREO1cXiDHSZj_EYqXq0kpnBl252ex0IHqYPsTSLW1U5WtQoScgJ7TwAAL1BwaVB-7ijwRXiMK0z3ZQbl7JUROHeQ0zfGQNowa20w7s2lUiPIF2zgj82S4I9oGJ3j3DMUhQRnvOopf5T-MrYXs8bWFTTROR3co9xrstT_JvJEKS7_1_w0v-x0HyhrnNgxg_MxdBIdSgSM5aTVoi71VyKWdTz34kB"/>
+</div>
+<div class="absolute -bottom-4 -right-4 bg-background border border-secondary p-2 flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary" data-icon="verified_user">verified_user</span>
+<span class="font-label-caps text-xs">MKT &amp; COMM</span>
+</div>
+</div>
+<div class="text-left md:pl-stack-lg border-l-0 md:border-l border-outline-variant">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-2">Dinh Thai Son</h2>
+<p class="font-body-lg text-on-surface-variant italic mb-stack-md">Marketing &amp; Truyền thông</p>
+<p class="font-body-md text-on-surface-variant max-w-md">
+            Dedicated to crafting digital narratives that bridge academic rigor and market dynamics. Exploring the intersection of human behavior and editorial design.
+          </p>
+<div class="flex gap-4 mt-stack-md">
+<button class="bg-primary text-on-primary px-stack-md py-2 font-label-caps hover:underline decoration-1 underline-offset-4 transition-all">View Research</button>
+<button class="border border-secondary text-secondary px-stack-md py-2 font-label-caps hover:bg-secondary hover:text-white transition-all">Contact</button>
+</div>
+</div>
+</div>
+</section>
+<section class="px-margin-page py-stack-xl bg-surface-container-low/50 relative">
+<div class="max-w-[1400px] mx-auto">
+<div class="flex justify-between items-end mb-stack-lg border-b border-outline-variant pb-stack-sm">
+<h3 class="font-headline-lg text-headline-lg text-primary">Module Explorer</h3>
+<p class="font-label-caps text-secondary pb-1">01 — ACADEMIC PILLARS</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-editorial">
+<div class="md:col-span-8 group">
+<div class="relative overflow-hidden aspect-[16/9] mb-stack-sm">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A sophisticated editorial photography spread featuring a young professional in a creative workspace environment. The lighting is warm and cinematic, suggesting intellectual depth. The palette is dominated by rich creams, deep burgundies, and subtle wood tones. The composition is clean and modern with a focus on artisanal details." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPR_R2t6r5kFwdicC09E-saLUigN8HgQKx9mAjbx4iuTPuPtLRWTqhKhppg-HgUGsL786bxRl6Uhk9bIiI4PPX1iThefphTb3QqQ_TY0G1NAJmVz9VSQKkvmBDdjb-NDqYHGT7b91hw8oyY1UwV4N6M17QYb6yi7z0QoF3PEQdO3-CJKqSjK9-Tk3JEkO8iVM-Xv5Sxpmo1iXBczzJOFiX4kkbfKJvIz-TZgTsT4hFLO9v6Vaz11trc4LNu44veH4TttoaZTJg__fa"/>
+<div class="absolute top-4 left-4 bg-primary text-white font-label-caps px-4 py-1 text-xs">FEATURED WORK</div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-headline-lg text-3xl text-on-surface group-hover:text-primary transition-colors">Strategic Brand Communication</h4>
+<p class="font-body-md text-on-surface-variant mt-2 max-w-xl">An analytical deep-dive into digital storytelling through the lens of academic marketing frameworks. Research focused on emotional resonance in editorial platforms.</p>
+</div>
+<span class="material-symbols-outlined text-4xl text-outline-variant mt-2">arrow_outward</span>
+</div>
+</div>
+<div class="md:col-span-4 flex flex-col gap-stack-lg">
+<div class="bg-surface-container-lowest p-stack-md border border-outline-variant asymmetric-float">
+<div class="flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-secondary" data-icon="history_edu">history_edu</span>
+<h5 class="font-label-caps text-primary">CORE COMPETENCIES</h5>
+</div>
+<ul class="space-y-4">
+<li class="dash-list-item font-body-md text-on-surface-variant">Editorial Content Strategy</li>
+<li class="dash-list-item font-body-md text-on-surface-variant">Academic Integrity Analysis</li>
+<li class="dash-list-item font-body-md text-on-surface-variant">Market Segmentation Research</li>
+<li class="dash-list-item font-body-md text-on-surface-variant">High-Fashion Boutique Aesthetic</li>
+</ul>
+</div>
+<div class="group cursor-pointer">
+<div class="aspect-square bg-secondary-container/20 border border-secondary/20 flex items-center justify-center p-stack-lg relative">
+<span class="material-symbols-outlined text-[100px] text-secondary opacity-30 absolute top-0 right-0 transform translate-x-4 -translate-y-4">auto_awesome</span>
+<div class="text-center">
+<p class="font-headline-lg text-primary text-4xl mb-2 italic">Exhibition 2024</p>
+<p class="font-label-caps text-secondary group-hover:underline">Explore the Archive</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="px-margin-page py-stack-xl">
+<div class="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-2 gap-stack-xl items-center">
+<div class="relative">
+<div class="absolute -top-12 -left-8 text-primary opacity-20">
+<span class="material-symbols-outlined text-9xl">format_quote</span>
+</div>
+<h2 class="font-display-lg text-4xl md:text-5xl text-primary leading-tight italic">
+             "Intellectual depth meets artisanal quality in every campaign designed."
+           </h2>
+<p class="font-body-lg text-on-surface-variant mt-stack-md border-l-2 border-primary pl-stack-md">
+             My approach focuses on creating warm, nostalgic, and curated experiences that resonate with an audience valuing refined storytelling.
+           </p>
+</div>
+<div class="space-y-stack-md">
+<div class="flex items-center gap-stack-md group">
+<div class="w-16 h-16 shrink-0 bg-surface-container-high flex items-center justify-center group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-on-primary" data-icon="school">school</span>
+</div>
+<div>
+<p class="font-label-caps text-secondary text-xs">EDUCATION</p>
+<p class="font-body-lg text-on-surface font-bold">Marketing &amp; Truyền thông</p>
+</div>
+</div>
+<div class="flex items-center gap-stack-md group">
+<div class="w-16 h-16 shrink-0 bg-surface-container-high flex items-center justify-center group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-on-primary" data-icon="work">work</span>
+</div>
+<div>
+<p class="font-label-caps text-secondary text-xs">EXPERIENCE</p>
+<p class="font-body-lg text-on-surface font-bold">Editorial Specialist Intern</p>
+</div>
+</div>
+<div class="flex items-center gap-stack-md group">
+<div class="w-16 h-16 shrink-0 bg-surface-container-high flex items-center justify-center group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-on-primary" data-icon="language">language</span>
+</div>
+<div>
+<p class="font-label-caps text-secondary text-xs">LANGUAGES</p>
+<p class="font-body-lg text-on-surface font-bold">English (IELTS 8.0), Vietnamese</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<footer class="w-full py-stack-xl px-margin-page flex flex-col md:flex-row justify-between items-center gap-stack-md border-t border-outline-variant bg-background">
+<div class="flex flex-col items-center md:items-start gap-2">
+<div class="font-headline-lg text-headline-lg text-primary italic">Silva Editorial</div>
+<p class="font-body-md text-on-surface-variant text-center md:text-left">© 2024 Dinh Thai Son. All rights reserved. <br/>Institutional access available upon request.</p>
+</div>
+<div class="flex gap-gutter-editorial">
+<a class="font-label-caps text-on-surface-variant hover:text-primary hover:underline transition-all" href="#">Academic Integrity</a>
+<a class="font-label-caps text-on-surface-variant hover:text-primary hover:underline transition-all" href="#">Contact</a>
+<a class="font-label-caps text-on-surface-variant hover:text-primary hover:underline transition-all" href="#">Archives</a>
+<a class="font-label-caps text-on-surface-variant hover:text-primary hover:underline transition-all" href="#">Privacy Policy</a>
+</div>
+</footer>
+</main>
+<button class="fixed bottom-10 right-10 z-50 bg-primary text-on-primary p-4 rounded-full shadow-lg hover:scale-110 transition-transform group">
+<span class="material-symbols-outlined" data-icon="chat_bubble">chat_bubble</span>
+<span class="absolute right-full mr-4 bg-background border border-primary text-primary px-4 py-1 rounded font-label-caps text-xs opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap">Collaborate</span>
+</button>
+<script>
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+
+    window.addEventListener('scroll', () => {
+      const nav = document.getElementById('top-app-bar');
+      if (window.scrollY > 50) {
+        nav.classList.add('shadow-sm');
+      } else {
+        nav.classList.remove('shadow-sm');
+      }
+    });
+  </script>
+</body></html>

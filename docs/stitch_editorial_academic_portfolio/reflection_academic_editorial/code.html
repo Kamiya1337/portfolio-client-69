@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Tổng kết &amp; Suy ngẫm | Silva Editorial</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&amp;family=Work+Sans:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed": "#ffdad6",
+                        "on-error-container": "#93000a",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-container": "#b0afac",
+                        "tertiary-container": "#424340",
+                        "inverse-on-surface": "#f3f0ef",
+                        "on-error": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "on-primary-fixed": "#410000",
+                        "tertiary-fixed-dim": "#c8c6c3",
+                        "on-background": "#1b1c1c",
+                        "surface-container-low": "#f6f3f2",
+                        "primary-container": "#8b0000",
+                        "error-container": "#ffdad6",
+                        "surface-container": "#f0eded",
+                        "inverse-primary": "#ffb4a8",
+                        "error": "#ba1a1a",
+                        "primary-fixed": "#ffdad4",
+                        "inverse-surface": "#303030",
+                        "outline": "#8e706b",
+                        "on-tertiary": "#ffffff",
+                        "surface-tint": "#b52619",
+                        "secondary": "#a23c36",
+                        "tertiary-fixed": "#e4e2de",
+                        "background": "#fcf9f8",
+                        "secondary-fixed-dim": "#ffb4ac",
+                        "on-tertiary-fixed-variant": "#474744",
+                        "secondary-container": "#fd8176",
+                        "on-primary-fixed-variant": "#920703",
+                        "on-secondary-fixed-variant": "#832521",
+                        "on-tertiary-fixed": "#1b1c1a",
+                        "primary-fixed-dim": "#ffb4a8",
+                        "surface": "#fcf9f8",
+                        "tertiary": "#2c2d2a",
+                        "on-surface-variant": "#5a403c",
+                        "primary": "#610000",
+                        "surface-bright": "#fcf9f8",
+                        "on-primary-container": "#ff907f",
+                        "surface-container-highest": "#e4e2e1",
+                        "on-secondary-fixed": "#410002",
+                        "on-surface": "#1b1c1c",
+                        "surface-variant": "#e4e2e1",
+                        "outline-variant": "#e3beb8",
+                        "surface-dim": "#dcd9d9",
+                        "surface-container-high": "#eae7e7",
+                        "on-secondary-container": "#731a17",
+                        "surface-container-lowest": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-md": "24px",
+                        "stack-sm": "8px",
+                        "stack-xl": "96px",
+                        "stack-lg": "48px",
+                        "gutter-editorial": "32px",
+                        "margin-page": "64px"
+                    },
+                    "fontFamily": {
+                        "label-caps": ["Work Sans"],
+                        "headline-lg": ["Playfair Display"],
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "body-lg": ["Work Sans"],
+                        "display-lg": ["Playfair Display"],
+                        "body-md": ["Work Sans"]
+                    },
+                    "fontSize": {
+                        "label-caps": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                        "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["36px", {"lineHeight": "42px", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "32px", "fontWeight": "400"}],
+                        "display-lg": ["84px", {"lineHeight": "92px", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "28px", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .paper-texture {
+            background-image: url("https://www.transparenttextures.com/patterns/natural-paper.png");
+        }
+        .bow-decoration {
+            filter: drop-shadow(2px 2px 2px rgba(99, 13, 13, 0.05));
+        }
+        .asymmetric-bleed {
+            margin-right: -64px;
+        }
+        @media (max-width: 768px) {
+            .asymmetric-bleed {
+                margin-right: 0;
+            }
+        }
+        .custom-dash::before {
+            content: "—";
+            color: #610000;
+            margin-right: 8px;
+            font-weight: bold;
+        }
+        .handwritten-accents {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-secondary-fixed selection:text-primary min-h-screen overflow-x-hidden paper-texture">
+<!-- TopAppBar from JSON -->
+<header class="fixed top-0 left-0 w-full bg-background/80 backdrop-blur-md z-50 border-b border-outline-variant">
+<div class="flex justify-between items-center w-full px-margin-page py-stack-sm max-w-[1920px] mx-auto">
+<a class="font-headline-lg text-headline-lg italic text-primary" href="#">Silva Editorial</a>
+<nav class="hidden md:flex items-center gap-stack-lg">
+<a class="text-on-surface-variant font-body-md hover:italic hover:text-primary transition-all duration-300" href="#">Portfolio</a>
+<a class="text-on-surface-variant font-body-md hover:italic hover:text-primary transition-all duration-300" href="#">Archive</a>
+<a class="text-on-surface-variant font-body-md hover:italic hover:text-primary transition-all duration-300" href="#">About</a>
+<a class="text-on-surface-variant font-body-md hover:italic hover:text-primary transition-all duration-300" href="#">Contact</a>
+</nav>
+<div class="flex items-center gap-stack-md text-secondary">
+<button class="hover:scale-110 active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+<button class="md:hidden">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+</div>
+</header>
+<!-- SideNavBar (Hidden on desktop for this specific editorial layout, but kept logic for top-level navigation) -->
+<!-- Determined suppression of SideNav as this acts like a sub-focused "Task/Reflection" page as per prompt instructions -->
+<main class="pt-[120px] pb-stack-xl px-margin-page max-w-[1400px] mx-auto relative">
+<!-- Decorative Ribbon Background Elements -->
+<div class="absolute top-10 -left-12 opacity-10 pointer-events-none rotate-[-15deg]">
+<span class="material-symbols-outlined text-[200px] text-primary" style="font-variation-settings: 'FILL' 1;">fluid_med</span>
+</div>
+<div class="absolute bottom-20 -right-20 opacity-5 pointer-events-none rotate-[45deg]">
+<span class="material-symbols-outlined text-[300px] text-primary">card_giftcard</span>
+</div>
+<!-- Hero Section: Expressive Oversized Title -->
+<section class="mb-stack-xl relative z-10">
+<div class="flex flex-col gap-4 max-w-4xl">
+<p class="font-label-caps text-label-caps text-secondary tracking-widest uppercase">Project Conclusion</p>
+<h1 class="font-headline-lg text-[64px] md:text-[84px] leading-tight italic text-primary">
+                    Tổng kết &amp; Suy ngẫm
+                </h1>
+<div class="w-24 h-1 bg-primary mt-2"></div>
+</div>
+</section>
+<!-- Editorial Content Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-editorial items-start">
+<!-- Left Column: Personal Narrative -->
+<div class="md:col-span-7 flex flex-col gap-stack-lg">
+<div class="space-y-stack-md">
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                        Nhìn lại hành trình sáng tạo vừa qua, tôi nhận thấy mỗi bước đi đều là một sự kết hợp giữa lý trí hàn lâm và cảm hứng nghệ thuật. Đây không chỉ là việc hoàn thành các mục tiêu đề ra, mà là một quá trình tự khám phá bản sắc cá nhân thông qua những đường nét và màu sắc.
+                    </p>
+<p class="font-body-md text-body-md text-on-surface-variant/80 italic handwritten-accents border-l-2 border-secondary/30 pl-6">
+                        "Sự sáng tạo thực thụ bắt đầu khi chúng ta ngừng cố gắng làm cho mọi thứ hoàn hảo và bắt đầu làm cho chúng có ý nghĩa."
+                    </p>
+</div>
+<!-- Pull Quote Section -->
+<div class="py-stack-lg relative overflow-visible">
+<span class="material-symbols-outlined absolute -top-4 -left-8 text-secondary/10 text-[120px] rotate-180">format_quote</span>
+<blockquote class="font-display-lg text-[32px] md:text-[48px] leading-tight text-primary italic relative z-10 pr-margin-page">
+                        Thực tế là cách chúng ta làm cho thế giới phức tạp trở nên dễ hiểu và tươi đẹp hơn.
+                    </blockquote>
+<div class="absolute -bottom-4 right-20 w-32 h-32 opacity-10">
+<!-- Decorative Bow Placeholder/Symbol -->
+<span class="material-symbols-outlined text-[100px] text-primary" data-icon="featured_seasonal">feature_search</span>
+</div>
+</div>
+<!-- Key Takeaways List -->
+<div class="p-stack-lg bg-surface-container-low border border-outline-variant/30 rounded-lg">
+<h3 class="font-label-caps text-label-caps text-secondary mb-stack-md">Những bài học quý giá</h3>
+<ul class="space-y-4">
+<li class="custom-dash font-body-md">Sự nhất quán trong phong cách tạo nên niềm tin nơi độc giả.</li>
+<li class="custom-dash font-body-md">Sử dụng khoảng trắng không phải là lãng phí, mà là sự tôn trọng thị giác.</li>
+<li class="custom-dash font-body-md">Mỗi chi tiết nhỏ nhất như dải ruy băng hay nét bút đều kể một câu chuyện riêng.</li>
+</ul>
+</div>
+</div>
+<!-- Right Column: Artistic Image Placement -->
+<div class="md:col-span-5 relative mt-stack-lg md:mt-0">
+<div class="relative z-10 shadow-soft-burgundy group">
+<!-- Image using DATA:IMAGE:IMAGE_74 -->
+<img alt="Reflection" class="w-full aspect-[3/4] object-cover grayscale-[0.2] hover:grayscale-0 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdESQlEjw2A-_RePqU42GHXAfOm2jq1LcAKc7zXQfF3UApgko81gdFI2ZtbHlRcMntZSDiy1x3UhWxgxZ8aGlra6qy1Emvxhw4OAqcHjKg3tDupKKIVzU4FyLHNr1RHsULUMn7IXmRww1npOydtPddHbahH5uWZ_nfm7BIFRwLDAo7xP60L8hdYpRHv3EM9fB3fhRce2qB8nmPtj9HPwPHXzUAZUnm6OJtfeak3bs4P8P2u-1HCtwy-7HLJHKnyfHvg0vEK00To4Nb"/>
+<!-- Decorative Corner Ribbon Overlay -->
+<div class="absolute -top-6 -right-6 w-24 h-24 text-secondary rotate-[15deg] bow-decoration">
+<span class="material-symbols-outlined text-[80px]" style="font-variation-settings: 'FILL' 1;">feature_search</span>
+</div>
+</div>
+<!-- Hand-inked Annotation -->
+<div class="mt-stack-md text-right pr-4">
+<p class="font-body-md italic text-secondary handwritten-accents">— Portfolio by Juliana Silva, 2024</p>
+</div>
+<!-- Secondary Visual Group -->
+<div class="mt-stack-xl flex justify-end">
+<div class="w-2/3 border-t border-outline-variant pt-stack-sm text-on-surface-variant/60 font-label-caps text-[10px] tracking-tighter">
+                        JULIANA SILVA / ACADEMIC &amp; EDITORIAL / VOL 01
+                    </div>
+</div>
+</div>
+</div>
+<!-- Footer Call to Action (Editorial Style) -->
+<section class="mt-stack-xl pt-stack-lg border-t border-outline-variant flex flex-col md:flex-row justify-between items-end gap-stack-lg">
+<div class="max-w-md">
+<h4 class="font-headline-lg text-[24px] text-primary italic mb-2">Tiếp tục hành trình?</h4>
+<p class="font-body-md text-on-surface-variant">Tôi luôn sẵn lòng đón nhận những cuộc trò chuyện mới về thiết kế và học thuật.</p>
+</div>
+<div class="flex gap-4">
+<button class="px-stack-lg py-stack-sm bg-primary text-on-primary font-label-caps hover:underline transition-all active:scale-95">
+                    Liên hệ ngay
+                </button>
+<button class="px-stack-lg py-stack-sm border border-secondary text-secondary font-label-caps hover:underline transition-all active:scale-95">
+                    Tải Portfolio (PDF)
+                </button>
+</div>
+</section>
+</main>
+<!-- Shared Footer from JSON -->
+<footer class="w-full py-stack-xl px-margin-page flex flex-col md:flex-row justify-between items-center gap-stack-md border-t border-outline-variant bg-background">
+<div class="font-headline-lg text-headline-lg text-primary">Silva Editorial</div>
+<div class="flex flex-wrap justify-center gap-stack-md">
+<a class="text-on-surface-variant hover:text-primary transition-all font-label-caps" href="#">Academic Integrity</a>
+<a class="text-on-surface-variant hover:text-primary transition-all font-label-caps" href="#">Contact</a>
+<a class="text-on-surface-variant hover:text-primary transition-all font-label-caps" href="#">Archives</a>
+<a class="text-on-surface-variant hover:text-primary transition-all font-label-caps" href="#">Privacy Policy</a>
+</div>
+<div class="font-body-md text-body-md text-on-surface-variant text-center md:text-right">
+            © 2024 Juliana Silva. All rights reserved. Institutional access available upon request.
+        </div>
+</footer>
+<script>
+        // Micro-interaction for the quote reveal
+        document.addEventListener('DOMContentLoaded', () => {
+            const quote = document.querySelector('blockquote');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('opacity-100');
+                        entry.target.classList.remove('opacity-0', 'translate-y-4');
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            quote.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-4');
+            observer.observe(quote);
+
+            // Button active state interaction based on JSON instructions: scale-95
+            const buttons = document.querySelectorAll('button, a');
+            buttons.forEach(btn => {
+                btn.addEventListener('mousedown', () => btn.classList.add('scale-95'));
+                btn.addEventListener('mouseup', () => btn.classList.remove('scale-95'));
+                btn.addEventListener('mouseleave', () => btn.classList.remove('scale-95'));
+            });
+        });
+    </script>
+</body></html>

@@ -1,0 +1,45 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
+  theme: {
+    extend: {
+      colors: {
+        ivory: '#fcf9f8',
+        paper: '#f6f3f2',
+        taupe: '#e4e2e1',
+        beige: '#e3beb8',
+        cherry: '#610000',
+        burgundy: '#a23c36',
+        blush: '#ffdad6',
+        charcoal: '#1b1c1c',
+        obsidian: '#303030',
+        'dark-surface': '#2c2d2a',
+        'muted-dark': '#5a403c',
+        'muted-light': '#f3f0ef',
+        outline: '#8e706b',
+        'border-light': '#e3beb8',
+        'border-dark': 'rgba(252, 249, 248, 0.18)',
+        'stitch-ivory': '#F3F0EA',
+        'stitch-paper-warm': '#EDE8DF',
+        'stitch-taupe': '#D6CAB8',
+        'stitch-beige': '#CFC4B4',
+        'stitch-charcoal': '#252422',
+        'stitch-obsidian': '#080807',
+        'stitch-dark-surface': '#141412',
+        'stitch-muted-dark': '#6F6A62',
+        'stitch-muted-light': '#B8B2A8',
+        'stitch-border-light': 'rgba(37, 36, 34, 0.16)',
+        'stitch-border-dark': 'rgba(243, 240, 234, 0.16)',
+      },
+      fontFamily: {
+        sans: ['Work Sans', 'Be Vietnam Pro', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        display: ['Playfair Display', 'serif'],
+      },
+      spacing: {
+        sidebar: '16rem',
+        'section-gap': '8rem',
+      },
+    },
+  },
+  plugins: [],
+};

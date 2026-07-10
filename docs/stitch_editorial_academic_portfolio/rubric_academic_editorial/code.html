@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Assessment Matrix | Juliana Silva Editorial</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&amp;family=Work+Sans:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed": "#ffdad6",
+                        "on-error-container": "#93000a",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-container": "#b0afac",
+                        "tertiary-container": "#424340",
+                        "inverse-on-surface": "#f3f0ef",
+                        "on-error": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "on-primary-fixed": "#410000",
+                        "tertiary-fixed-dim": "#c8c6c3",
+                        "on-background": "#1b1c1c",
+                        "surface-container-low": "#f6f3f2",
+                        "primary-container": "#8b0000",
+                        "error-container": "#ffdad6",
+                        "surface-container": "#f0eded",
+                        "inverse-primary": "#ffb4a8",
+                        "error": "#ba1a1a",
+                        "primary-fixed": "#ffdad4",
+                        "inverse-surface": "#303030",
+                        "outline": "#8e706b",
+                        "on-tertiary": "#ffffff",
+                        "surface-tint": "#b52619",
+                        "secondary": "#a23c36",
+                        "tertiary-fixed": "#e4e2de",
+                        "background": "#fcf9f8",
+                        "secondary-fixed-dim": "#ffb4ac",
+                        "on-tertiary-fixed-variant": "#474744",
+                        "secondary-container": "#fd8176",
+                        "on-primary-fixed-variant": "#920703",
+                        "on-secondary-fixed-variant": "#832521",
+                        "on-tertiary-fixed": "#1b1c1a",
+                        "primary-fixed-dim": "#ffb4a8",
+                        "surface": "#fcf9f8",
+                        "tertiary": "#2c2d2a",
+                        "on-surface-variant": "#5a403c",
+                        "primary": "#610000",
+                        "surface-bright": "#fcf9f8",
+                        "on-primary-container": "#ff907f",
+                        "surface-container-highest": "#e4e2e1",
+                        "on-secondary-fixed": "#410002",
+                        "on-surface": "#1b1c1c",
+                        "surface-variant": "#e4e2e1",
+                        "outline-variant": "#e3beb8",
+                        "surface-dim": "#dcd9d9",
+                        "surface-container-high": "#eae7e7",
+                        "on-secondary-container": "#731a17",
+                        "surface-container-lowest": "#ffffff"
+                    },
+                    "spacing": {
+                        "stack-md": "24px",
+                        "stack-sm": "8px",
+                        "stack-xl": "96px",
+                        "stack-lg": "48px",
+                        "gutter-editorial": "32px",
+                        "margin-page": "64px"
+                    },
+                    "fontFamily": {
+                        "label-caps": ["Work Sans"],
+                        "headline-lg": ["Playfair Display"],
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "body-lg": ["Work Sans"],
+                        "display-lg": ["Playfair Display"],
+                        "body-md": ["Work Sans"]
+                    },
+                    "fontSize": {
+                        "label-caps": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                        "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["36px", {"lineHeight": "42px", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "32px", "fontWeight": "400"}],
+                        "display-lg": ["84px", {"lineHeight": "92px", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "28px", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: #fcf9f8;
+            background-image: url("https://www.transparenttextures.com/patterns/natural-paper.png");
+            background-attachment: fixed;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .bow-flourish {
+            mask-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M50 50 C 20 20, 0 40, 50 50 C 100 40, 80 20, 50 50 C 60 80, 40 100, 50 50 C 40 100, 60 80, 50 50" stroke="black" fill="none"/></svg>');
+        }
+        .cherry-dash::before {
+            content: "—";
+            color: #610000;
+            margin-right: 8px;
+            font-weight: bold;
+        }
+        .editorial-grid {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 64px;
+        }
+        @media (max-width: 768px) {
+            .editorial-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body class="text-on-background font-body-md overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 bg-background/80 backdrop-blur-sm border-b border-outline-variant">
+<div class="flex justify-between items-center w-full px-margin-page py-stack-sm max-w-[1920px] mx-auto">
+<div class="font-headline-lg text-headline-lg italic text-primary dark:text-primary-fixed">
+                Silva Editorial
+            </div>
+<nav class="hidden md:flex gap-stack-lg items-center">
+<a class="text-on-surface-variant font-body-md hover:italic hover:text-primary transition-all duration-300" href="#">Portfolio</a>
+<a class="text-on-surface-variant font-body-md hover:italic hover:text-primary transition-all duration-300" href="#">Archive</a>
+<a class="text-primary font-bold border-b-2 border-primary pb-1" href="#">Research</a>
+<a class="text-on-surface-variant font-body-md hover:italic hover:text-primary transition-all duration-300" href="#">Contact</a>
+<button class="material-symbols-outlined text-secondary ml-stack-md" data-icon="search">search</button>
+</nav>
+<button class="md:hidden material-symbols-outlined text-primary" data-icon="menu">menu</button>
+</div>
+</header>
+<main class="pt-[120px] pb-stack-xl px-margin-page max-w-[1440px] mx-auto">
+<!-- Hero Section: Assessment Matrix -->
+<section class="relative mb-stack-xl">
+<div class="flex flex-col md:flex-row justify-between items-end gap-stack-lg">
+<div class="max-w-3xl">
+<span class="font-label-caps text-label-caps text-secondary mb-stack-sm block">QUALITY ASSURANCE FRAMEWORK</span>
+<h1 class="font-display-lg text-display-lg italic text-primary leading-tight">
+                        Assessment Matrix
+                    </h1>
+</div>
+<!-- Readiness Indicator (Visual Representation) -->
+<div class="relative group">
+<div class="w-48 h-48 rounded-full border-2 border-outline-variant flex items-center justify-center p-4 relative overflow-hidden">
+<div class="absolute inset-0 bg-primary opacity-5 transform translate-y-full group-hover:translate-y-0 transition-transform duration-700 ease-out"></div>
+<div class="text-center z-10">
+<span class="block font-label-caps text-label-caps text-on-surface-variant">CURRENT READINESS</span>
+<span class="block font-headline-lg text-headline-lg text-primary">100%</span>
+</div>
+</div>
+<!-- Decorative Bow Flourish (Simulated) -->
+<div class="absolute -top-4 -right-4 w-12 h-12 text-secondary">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">fluid_med</span>
+</div>
+</div>
+</div>
+<div class="mt-stack-lg border-t border-outline-variant pt-stack-md flex flex-col md:flex-row justify-between items-start gap-stack-lg">
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl italic">
+                    A multi-layered evaluation of editorial integrity, academic rigor, and creative synthesis within the Silva collection.
+                </p>
+<button class="border border-secondary text-secondary font-label-caps text-label-caps px-stack-lg py-stack-sm hover:underline hover:-translate-y-1 transition-all duration-300">
+                    DOWNLOAD PDF REPORT
+                </button>
+</div>
+</section>
+<!-- Main Content Area: Editorial Grid -->
+<div class="editorial-grid items-start">
+<!-- Sidebar: Context & Metadata -->
+<aside class="space-y-stack-xl">
+<div class="p-stack-lg bg-surface-container-lowest border border-outline-variant relative overflow-hidden">
+<h3 class="font-label-caps text-label-caps text-primary mb-stack-md">CORE PRINCIPLES</h3>
+<ul class="space-y-stack-sm font-body-md text-on-surface">
+<li class="cherry-dash">Precision in sourcing</li>
+<li class="cherry-dash">Narrative fluidity</li>
+<li class="cherry-dash">Visual-textual harmony</li>
+<li class="cherry-dash">Ethical attribution</li>
+</ul>
+<!-- Subtle background decoration -->
+<span class="absolute -bottom-4 -right-4 material-symbols-outlined text-8xl text-secondary opacity-5 select-none" data-icon="auto_stories">auto_stories</span>
+</div>
+<div class="relative pt-stack-md">
+<img alt="Reference Image 75" class="w-full grayscale hover:grayscale-0 transition-all duration-500 shadow-sm border border-outline-variant" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_AgPcxWqBCzhiiee51ymDuae-PE1k6tW0l-vwaeR-LXdu70840ER2NbSziv-uG4kOIvVJkzhWlMVM9ytQix1C6nN0dlh8KCD8BJxiMFnc-9Bafn6_7sDeOe4nQ50N8ih89lMMMqCburJhUvNwFrAQHLcOcSx132OAlsnYOKRvoff0ntEU_NaG3GTfcIqkFYJZ0IQkBd2pDhTwrQEk-XCrz4gjyR1UMbEbL2224nqA-3NWJFW-OxxOqxEtsny3VVw6Ejkpa0lPkDYL"/>
+<div class="mt-stack-sm">
+<span class="font-label-caps text-[10px] text-on-surface-variant tracking-widest">FIG 1.2 — ARCHIVAL SYNTHESIS OVERVIEW</span>
+</div>
+</div>
+</aside>
+<!-- Main Evaluation Matrix -->
+<section class="space-y-stack-lg">
+<!-- Criteria Item 01 -->
+<div class="group border-b border-outline-variant pb-stack-lg transition-all duration-500">
+<div class="flex justify-between items-baseline mb-stack-sm">
+<h2 class="font-headline-lg text-headline-lg text-primary italic">Data Integrity</h2>
+<span class="font-label-caps text-secondary flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+                             OPTIMIZED
+                        </span>
+</div>
+<div class="flex flex-col md:flex-row gap-stack-lg">
+<p class="font-body-md text-on-surface-variant flex-1">
+                            Verification of primary source materials against digital repositories. Ensuring the translation of academic data remains untouched by creative flourish while maintaining readability.
+                        </p>
+<div class="flex-none">
+<span class="font-label-caps text-on-surface-variant block mb-1">STAKEHOLDER RATING</span>
+<div class="flex gap-1">
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Criteria Item 02 -->
+<div class="group border-b border-outline-variant pb-stack-lg transition-all duration-500">
+<div class="flex justify-between items-baseline mb-stack-sm">
+<h2 class="font-headline-lg text-headline-lg text-primary italic">Chronology Synthesis</h2>
+<span class="font-label-caps text-secondary flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+                             COMPLETE
+                        </span>
+</div>
+<div class="flex flex-col md:flex-row gap-stack-lg">
+<p class="font-body-md text-on-surface-variant flex-1">
+                            Mapping of historical milestones through a curated visual timeline. This criterion measures the seamless transition between eras and the cohesion of stylistic evolution.
+                        </p>
+<div class="flex-none">
+<span class="font-label-caps text-on-surface-variant block mb-1">DENSITY INDEX</span>
+<div class="w-32 h-1 bg-surface-container-high relative">
+<div class="absolute inset-0 bg-primary w-[85%]"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Criteria Item 03 -->
+<div class="group border-b border-outline-variant pb-stack-lg transition-all duration-500">
+<div class="flex justify-between items-baseline mb-stack-sm">
+<h2 class="font-headline-lg text-headline-lg text-primary italic">Aesthetic Governance</h2>
+<span class="font-label-caps text-secondary flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+                             HARMONIZED
+                        </span>
+</div>
+<div class="flex flex-col md:flex-row gap-stack-lg">
+<p class="font-body-md text-on-surface-variant flex-1">
+                            Adherence to the "Academic Editorial" design language. Checks for consistent use of cherry red accents, serif dominance, and tactile texture overlays across all digital touchpoints.
+                        </p>
+<div class="flex-none">
+<span class="font-label-caps text-on-surface-variant block mb-1">COHESION LEVEL</span>
+<span class="font-body-md italic text-primary">High Fidelity</span>
+</div>
+</div>
+</div>
+<!-- Criteria Item 04 -->
+<div class="group border-b border-outline-variant pb-stack-lg transition-all duration-500">
+<div class="flex justify-between items-baseline mb-stack-sm">
+<h2 class="font-headline-lg text-headline-lg text-primary italic">Portfolio Resonance</h2>
+<span class="font-label-caps text-secondary flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+                             ACTIVE
+                        </span>
+</div>
+<div class="flex flex-col md:flex-row gap-stack-lg">
+<p class="font-body-md text-on-surface-variant flex-1">
+                            Impact evaluation of showcased projects. This metric tracks user engagement depth and the qualitative feedback from institutional access requests.
+                        </p>
+<div class="flex-none">
+<button class="bg-primary text-on-primary font-label-caps text-[12px] px-4 py-2 hover:bg-secondary transition-colors">
+                                VIEW ANALYTICS
+                            </button>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Footer Visual: The Cherry Bow Accent -->
+<section class="mt-stack-xl flex flex-col items-center justify-center text-center">
+<div class="w-24 h-24 mb-stack-md">
+<svg class="fill-primary" viewbox="0 0 100 100">
+<path d="M50 40c-15-20-45-10-45 15s25 35 45 15c20 20 45 10 45-15s-30-35-45-15z"></path>
+<path d="M50 50c-5 20-15 40-30 45M50 50c5 20 15 40 30 45" fill="none" stroke="#610000" stroke-width="2"></path>
+</svg>
+</div>
+<p class="font-body-lg text-body-lg italic text-secondary max-w-lg">
+                "Intellectual depth is not found in complexity, but in the clarity of the synthesis."
+            </p>
+</section>
+</main>
+<!-- SideNavBar (Hidden on desktop, logic for tablet) -->
+<aside class="hidden lg:flex fixed left-0 top-0 h-screen flex-col py-stack-lg bg-surface-container-lowest border-r border-outline-variant w-20 hover:w-64 transition-all duration-500 group overflow-hidden z-40">
+<div class="px-6 mb-stack-xl">
+<span class="material-symbols-outlined text-primary text-3xl">menu_book</span>
+<span class="ml-4 font-headline-lg text-xl text-primary opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap">Silva</span>
+</div>
+<nav class="flex-1 flex flex-col">
+<a class="flex items-center gap-stack-sm text-on-surface-variant pl-6 py-4 hover:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined">overview</span>
+<span class="opacity-0 group-hover:opacity-100 transition-opacity font-label-caps text-xs">OVERVIEW</span>
+</a>
+<a class="flex items-center gap-stack-sm text-secondary font-bold border-l-4 border-secondary pl-[20px] py-4 bg-surface-container-high" href="#">
+<span class="material-symbols-outlined">analytics</span>
+<span class="opacity-0 group-hover:opacity-100 transition-opacity font-label-caps text-xs">MATRIX</span>
+</a>
+<a class="flex items-center gap-stack-sm text-on-surface-variant pl-6 py-4 hover:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined">gallery_thumbnail</span>
+<span class="opacity-0 group-hover:opacity-100 transition-opacity font-label-caps text-xs">EXHIBITIONS</span>
+</a>
+<a class="flex items-center gap-stack-sm text-on-surface-variant pl-6 py-4 hover:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined">newspaper</span>
+<span class="opacity-0 group-hover:opacity-100 transition-opacity font-label-caps text-xs">PRESS</span>
+</a>
+</nav>
+<div class="px-6 pt-stack-md border-t border-outline-variant">
+<a class="flex items-center gap-stack-sm text-on-surface-variant py-2 hover:text-primary" href="#">
+<span class="material-symbols-outlined text-xl">settings</span>
+</a>
+</div>
+</aside>
+<!-- Footer -->
+<footer class="w-full py-stack-xl px-margin-page flex flex-col md:flex-row justify-between items-center gap-stack-md border-t border-outline-variant bg-background">
+<div class="font-headline-lg text-headline-lg text-primary italic">Silva Editorial</div>
+<div class="flex flex-col items-center md:items-end gap-2">
+<div class="flex gap-stack-lg">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Academic Integrity</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Contact</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Archives</a>
+</div>
+<p class="font-body-md text-on-surface-variant opacity-70">
+                © 2024 Juliana Silva. All rights reserved. Institutional access available upon request.
+            </p>
+</div>
+</footer>
+<script>
+        // Micro-interactions for Assessment Matrix
+        document.querySelectorAll('.group.border-b').forEach(item => {
+            item.addEventListener('mouseenter', () => {
+                item.style.backgroundColor = 'rgba(139, 0, 0, 0.02)';
+                item.style.paddingLeft = '20px';
+            });
+            item.addEventListener('mouseleave', () => {
+                item.style.backgroundColor = 'transparent';
+                item.style.paddingLeft = '0px';
+            });
+        });
+
+        // Simple parallax effect for the Readiness indicator
+        window.addEventListener('scroll', () => {
+            const indicator = document.querySelector('.group .rounded-full');
+            if (indicator) {
+                const scrolled = window.scrollY;
+                indicator.style.transform = `translateY(${scrolled * 0.05}px)`;
+            }
+        });
+    </script>
+</body></html>
