@@ -22,8 +22,8 @@ export default function HomeTab({ setActiveTab }) {
             <p className="mt-5 text-xs font-bold uppercase tracking-[0.12em] text-muted-dark">Data-driven Thinking × Digital Creativity</p>
           </div>
           <div className="border-t border-border-light pt-7 md:col-span-8 md:border-l md:border-t-0 md:pl-10 md:pt-0">
-            <p className="max-w-3xl text-base leading-8 text-charcoal">Em là một người đam mê khám phá những tiềm năng của công nghệ và thế giới số. Định vị của em nằm ở sự kết hợp giữa tư duy logic dựa trên thực tế và sự sáng tạo không giới hạn. Em thích học hỏi cách các công cụ số vận hành, từ đó tìm cách tối ưu hóa chúng để tạo ra những sản phẩm sáng tạo, có thể chạm tới và mang lại giá trị cho người sử dụng. Portfolio này chính là cuốn nhật ký ghi lại hành trình em thử nghiệm, làm chủ các công cụ trong bộ môn Công nghệ số và AI, từng bước biến những kiến thức trên giảng đường thành sản phẩm thực tế.</p>
-            <p className="mt-6 max-w-3xl text-base leading-8 text-charcoal">Portfolio này không chỉ là tập hợp các bài tập bộ môn Công nghệ số và AI, mà còn là cuốn nhật ký ghi lại hành trình em khám phá, làm chủ công nghệ và từng bước chuyển hóa lý thuyết thành những sản phẩm mang tới cho công chúng.</p>
+            <p className="max-w-3xl text-base leading-8 text-charcoal">Em là một người luôn bị cuốn hút bởi những điều kỳ diệu mà công nghệ và thế giới số có thể làm được. Bản thân em là sự kết hợp giữa một chút thực tế, logic nhưng cũng đầy những ý tưởng sáng tạo không giới hạn. Em thích tìm tòi xem các công cụ số vận hành ra sao, rồi từ đó mày mò tối ưu chúng để tạo nên những sản phẩm thực sự hữu ích và chạm được đến người dùng.</p>
+            <p className="mt-6 max-w-3xl text-base leading-8 text-charcoal">Portfolio này chính là cuốn nhật ký ghi lại hành trình em tự học, thử nghiệm và làm chủ các công cụ trong bộ môn Công nghệ số và Ứng dụng trí tuệ nhân tạo. Nó không chỉ là nơi em tập hợp bài tập, mà là từng bước đi thực tế để em biến những kiến thức trên giảng đường thành các sản phẩm hoàn chỉnh, mang đậm dấu ấn cá nhân của em.</p>
           </div>
         </div>
       </section>

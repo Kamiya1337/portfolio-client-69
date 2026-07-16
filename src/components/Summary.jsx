@@ -5,23 +5,24 @@ const sections = [
     number: '01',
     label: 'Kiến thức',
     title: 'Kiến thức & Kỹ năng đã đạt được',
-    copy: `"Ban đầu, em nghĩ làm portfolio chỉ đơn giản là gom các bài đã làm rồi đưa lên một trang web cho đủ. Nhưng khi bắt tay vào làm thật, em mới nhận ra nếu chỉ để file lên thì sản phẩm nhìn khá rời rạc, người xem cũng khó thấy được quá trình học và sự thay đổi của bản thân qua từng bài.
+    copy: `Trước đây, em từng nghĩ làm portfolio chỉ đơn giản là gom tất cả bài tập lại rồi đưa lên một trang web cho đủ số lượng. Nhưng khi thực sự bắt tay vào làm, em mới nhận ra nếu chỉ tải file lên một cách máy móc, tổng thể nhìn sẽ rất rời rạc. Người xem cũng khó có thể hình dung được quá trình nỗ lực và sự thay đổi của bản thân em qua từng chặng đường.
 
-Thông qua học phần này, em biết cách sắp xếp tài liệu có hệ thống hơn, đặt tên file rõ ràng hơn và chia nội dung theo từng bài, từng phần để dễ theo dõi. Em cũng hiểu thêm về việc tìm kiếm thông tin, chọn lọc nguồn và sử dụng AI trong học tập một cách có kiểm soát hơn. Trước đây em thường hỏi AI khá tùy hứng, nghĩ gì hỏi đó, nhưng sau phần học về prompt, em thấy nếu mình đưa đủ bối cảnh, yêu cầu và định dạng mong muốn thì kết quả nhận được sẽ sát hơn và dễ dùng hơn.
+Nhờ học phần này, em đã biết cách quản lý và sắp xếp tài liệu một cách khoa học hơn—từ việc đặt tên file rõ ràng cho đến cách chia bố cục nội dung logic để người đọc dễ dàng theo dõi. Một thay đổi lớn khác là tư duy của em khi làm việc với AI. Trước đây em thường đặt câu hỏi khá cảm tính, nghĩ gì hỏi nấy. Nhưng sau khi được học sâu về prompt, em hiểu rằng nếu mình cung cấp đủ bối cảnh, yêu cầu cụ thể và định dạng rõ ràng, AI sẽ trở thành một trợ lý đắc lực, đưa ra kết quả chính xác và tối ưu hơn rất nhiều.
 
-Việc làm portfolio dưới dạng website cũng giúp em luyện thêm cách trình bày một sản phẩm số. Em phải tự cân nhắc bố cục, chia nội dung, gắn link báo cáo và sắp xếp minh chứng sao cho người xem không bị rối khi đọc."`,
+Việc tự tay xây dựng portfolio dưới dạng một website cũng giúp em rèn luyện tư duy thiết kế sản phẩm số. Em phải học cách đặt mình vào vị trí của người xem để cân nhắc từ bố cục giao diện, cách lồng ghép link báo cáo cho đến việc sắp xếp các minh chứng, sao cho tổng thể vừa trực quan, vừa giúp người đọc nắm bắt thông tin một cách nhanh chóng nhất.`,
   },
   {
     number: '02',
     label: 'Thách thức',
     title: 'Khó khăn gặp phải',
-    copy: 'Phần khó nhất với em không hẳn là viết từng báo cáo riêng lẻ, mà là ghép tất cả lại thành một sản phẩm hoàn chỉnh. Khi đưa lên web, em phải chỉnh khá nhiều thứ như bố cục, màu sắc, phần minh chứng, bảng rubric và cả cách hiển thị khi in hoặc xuất PDF. Trong quá trình làm, em có dùng AI để hỗ trợ một số phần như gợi ý giao diện, viết code và rà lại nội dung. Tuy vậy, em không bê nguyên kết quả AI tạo ra vào bài. Em vẫn phải tự chạy thử, kiểm tra lỗi, sửa những chỗ chưa đúng và thay các phần chung chung bằng thông tin thật trong quá trình làm của mình.',
+    copy: `Đối với em, thử thách lớn nhất không nằm ở việc hoàn thiện từng bài báo cáo riêng lẻ, mà là làm sao để kết nối tất cả chúng lại thành một chỉnh thể đồng nhất. Khi đưa nội dung lên website, em đã phải dành rất nhiều thời gian để căn chỉnh lại từ bố cục, màu sắc, cách hiển thị bảng rubric cho đến việc tối ưu giao diện khi in hoặc xuất file PDF.
+Trong quá trình xử lý, em có chủ động dùng AI để hỗ trợ tìm ý tưởng giao diện, tối ưu các đoạn code và rà soát lại nội dung. Tuy nhiên, em không lạm dụng hay bê nguyên những gì AI tạo ra vào bài làm của mình, thay vào đó, em luôn tự tay chạy thử, kiểm tra lỗi, chủ động điều chỉnh những điểm chưa hợp lý và thay thế những câu từ chung chung bằng chính dữ liệu và trải nghiệm thực tế mà em đã trải qua.`,
   },
   {
     number: '03',
     label: 'Next Steps',
     title: 'Kế hoạch hoàn thiện',
-    copy: 'Sau khi hoàn thành website, em sẽ kiểm tra lại toàn bộ các link báo cáo PDF để đảm bảo từng file mở đúng nội dung của từng bài. Với những bài không có sản phẩm riêng ngoài báo cáo, em sẽ ghi rõ rằng phần sản phẩm và minh chứng đã được trình bày trong file báo cáo, thay vì tạo thêm link hoặc thêm nội dung không có thật. Em cũng sẽ kiểm tra lại bản PDF xuất từ portfolio để chắc chắn khi nộp lên hệ thống thì nội dung không bị thiếu, lỗi font hoặc mất bố cục.',
+    copy: `Bước tiếp theo sau khi khung giao diện cơ bản hoàn thành là tiến hành rà soát kỹ thuật toàn diện. Em sẽ kiểm chứng tính chính xác của tất cả các liên kết báo cáo PDF để đảm bảo chúng trỏ đúng nguồn dữ liệu. Đối với những bài tập có phần minh chứng được tích hợp trực tiếp trong báo cáo chính, em sẽ ghi chú rõ ràng và mạch lạc, kiên quyết không tạo thêm các liên kết ảo hay làm sai lệch dữ liệu thực tế. Cuối cùng, việc tối ưu hóa định dạng hiển thị và kiểm tra kỹ lưỡng file PDF xuất bản (Print PDF) là ưu tiên hàng đầu, nhằm bảo toàn cấu trúc thẩm mỹ, font chữ chuẩn xác và tính toàn vẹn của nội dung khi nộp lên hệ thống.`,
   },
 ];
 
@@ -38,11 +39,11 @@ export default function Summary() {
             <p className="mt-5 text-right font-display text-xl italic text-burgundy">— Portfolio by {student.name}, {student.academicYear}</p>
           </div>
         </aside>
-        <section className="border border-border-light bg-cherry p-8 text-ivory sm:p-12 xl:col-span-12"><p className="dark-editorial-label">Academic Integrity</p><h2 className="mt-4 font-display text-4xl font-semibold italic">Cam kết Liêm chính Học thuật</h2><p className="mt-7 whitespace-pre-line text-base italic leading-8 text-muted-light">{`Em, Nguyễn Khánh Hợp, cam kết rằng các báo cáo và nội dung trong portfolio này phản ánh đúng quá trình học tập và thực hành của bản thân. Trong quá trình làm, em có sử dụng AI như một công cụ hỗ trợ, chủ yếu để gợi ý cách trình bày, hỗ trợ sửa code và kiểm tra lại một số phần nội dung.
+        <section className="border border-border-light bg-cherry p-8 text-ivory sm:p-12 xl:col-span-12"><p className="dark-editorial-label">Academic Integrity</p><h2 className="mt-4 font-display text-4xl font-semibold italic">Cam kết Liêm chính Học thuật</h2><p className="mt-7 whitespace-pre-line text-base italic leading-8 text-muted-light">{`Em, Nguyễn Khánh Hợp, xin cam kết toàn bộ nội dung báo cáo và tài liệu minh chứng trong portfolio này hoàn toàn phản ánh trung thực quá trình học tập, nghiên cứu và tự hoàn thiện của bản thân. Trong suốt lộ trình thực hiện, em đã chủ động ứng dụng AI như một công cụ hỗ trợ tư duy—bao gồm việc tham khảo cấu trúc trình bày, tối ưu hóa mã nguồn và rà soát tính logic của các lập luận.
 
-Với em, AI có thể giúp tiết kiệm thời gian và gợi ý hướng làm, nhưng không thể thay thế hoàn toàn việc tự học và tự làm bài. Em không tạo minh chứng giả, không ghi những sản phẩm không có thật và không cố tình trình bày sai quá trình thực hiện các bài tập của mình.
+Tuy nhiên, em luôn xác định rõ ranh giới giữa việc sử dụng AI như một phương tiện trợ lực và trách nhiệm tự học, tự chịu trách nhiệm với sản phẩm của mình. Mọi minh chứng, số liệu và liên kết ở đây đều được xây dựng trên kết quả thực hành thực tế, tuyệt đối không có sự thêu dệt hay ngụy tạo thông tin. Portfolio này là lời cam kết của em về sự nghiêm túc và đạo đức học thuật trong kỷ nguyên số.
 
-Em cảm ơn thầy cô đã dành thời gian xem portfolio này.`}</p><div className="mt-10 border-t border-border-dark pt-6"><p className="dark-editorial-label">Student</p><p className="mt-2 font-display text-3xl italic">{student.name}</p></div></section>
+Em xin chân thành cảm ơn thầy cô đã dành thời gian theo dõi và đánh giá hành trình này.`}</p><div className="mt-10 border-t border-border-dark pt-6"><p className="dark-editorial-label">Student</p><p className="mt-2 font-display text-3xl italic">{student.name}</p></div></section>
       </main>
     </div>
   );
